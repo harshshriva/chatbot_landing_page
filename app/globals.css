@@ -144,7 +144,7 @@ body {
 }
 
 .highlight {
-    color: #4A90E2;
+    color: #0095FF;
 }
 
 .hero-subtitle {
@@ -155,7 +155,7 @@ body {
 }
 
 .cta-button {
-    background: #4A90E2;
+    background: #0095FF;
     color: white;
     border: none;
     padding: 15px 30px;
@@ -414,7 +414,7 @@ body {
     text-align: center;
     font-size: 3rem;
     font-weight: 700;
-    color: #1e40af;
+    color: #004688;
     line-height: 1.2;
     max-width: 800px;
     margin-left: auto;
@@ -470,6 +470,7 @@ body {
     color: #1e293b;
     line-height: 1.2;
     margin-bottom: 24px;
+    text-align: left;
 }
 
 .builder-description {
@@ -478,11 +479,12 @@ body {
     line-height: 1.6;
     margin-bottom: 32px;
     /* max-width: 480px; */
-    margin-left: 20px;
+    /* margin-left: 20px; */
+    text-align: left;
 }
 
 .builder-cta-button {
-    background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+    background: linear-gradient(135deg, #0095FF 0%, #0095FF 100%);
     color: white;
     border: none;
     padding: 16px 32px;
@@ -567,6 +569,7 @@ body {
     color: #1e293b;
     line-height: 1.2;
     margin-bottom: 24px;
+    text-align: left;
 }
 
 .api-feature-description {
@@ -574,6 +577,7 @@ body {
     color: #64748b;
     line-height: 1.6;
     margin-bottom: 32px;
+    text-align: left;
     /* max-width: 480px; */
 }
 
@@ -635,7 +639,7 @@ body {
 .trusted-title {
     font-size: 32px;
     font-weight: 700;
-    color: #1e40af;
+    color: #004688;
     text-align: center;
     margin-bottom: 40px;
 }
@@ -655,6 +659,8 @@ body {
     gap: 60px;
     animation: scroll-logos 30s linear infinite;
     white-space: nowrap;
+    position: relative;
+    z-index: 2;
 }
 
 .trusted-logo {
@@ -684,6 +690,27 @@ body {
 /* Pause animation on hover */
 .trusted-logos-container:hover .trusted-logos {
     animation-play-state: paused;
+}
+
+.trusted-logos-container::before,
+.trusted-logos-container::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 80px;
+    pointer-events: none;
+    z-index: 3;
+}
+
+.trusted-logos-container::before {
+    left: 0;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0));
+}
+
+.trusted-logos-container::after {
+    right: 0;
+    background: linear-gradient(270deg, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0));
 }
 
 /* Tablet specific fix for hero image */
@@ -1100,7 +1127,7 @@ body {
     font-size: 2.5rem;
     font-weight: 700;
     margin-bottom: 80px;
-    color: #1e40af;
+    color: #004688;
     text-align: center;
 }
 
@@ -1315,7 +1342,7 @@ body {
 }
 
 .demo-highlight {
-    color: #4A90E2;
+    color: #0095FF;
 }
 
 .free-demo-subtitle {
@@ -1326,7 +1353,7 @@ body {
 }
 
 .free-demo-btn {
-    background: #2563eb;
+    background: #199AF2;
     color: #fff;
     border: none;
     border-radius: 22px;
@@ -1334,7 +1361,6 @@ body {
     font-size: 1rem;
     font-weight: 600;
     cursor: pointer;
-    box-shadow: 0 2px 8px rgba(37,99,235,0.10);
     transition: background 0.2s;
     display: inline-flex;
     align-items: center;
@@ -1342,7 +1368,7 @@ body {
 }
 
 .free-demo-btn:hover {
-    background: #1e40af;
+    background: #199AF2;
 }
 
 .free-demo-btn .button-arrow {
@@ -1395,13 +1421,14 @@ body {
 }
 
 .seamless-container {
-    /* max-width: 1200px; */
+    max-width: 1200px;
     margin: 0 auto;
     padding: 0 1rem;
     display: flex;
-    /* flex-direction: column; */
-    /* align-items: center; */
-    /* justify-content: center; */
+    flex-direction: column; 
+    align-items: center;
+    justify-content: center;
+    padding-top: 50px;
 }
 
 .seamless-container h2 {
@@ -1413,7 +1440,7 @@ body {
 }
 
 .seamless-highlight {
-    color: #4A90E2;
+    color: #0095FF;
     font-weight: 700;
     font-size: inherit;
     letter-spacing: 0.01em;
@@ -1461,7 +1488,7 @@ body {
 }
 
 .seamless-form button {
-    background: #1e40af;
+    background: #0195FF;
     color: #fff;
     border: none;
     border-radius: 20px;
@@ -1474,7 +1501,41 @@ body {
 }
 
 .seamless-form button:hover {
-    background: #1e3a8a;
+    background: #0195FF;
+}
+
+/* Seamless form submit button extracted from inline styles */
+.seamless-submit-btn {
+    background-color: #0195FF;
+    color: #fff;
+    border: none;
+    border-radius: 40px;
+    padding: 12px 36px;
+    font-size: 1.15rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 46px;
+    min-width: 145px;
+    box-shadow: 0 2px 8px rgba(37,99,235,0.10);
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.seamless-submit-btn:hover {
+    background-color: #0195FF;
+}
+
+.seamless-submit-arrow {
+    font-size: 1.25rem;
+    display: flex;
+    align-items: center;
+}
+
+.seamless-submit-label {
+    font-size: 1.05rem;
+    font-weight: 500;
 }
 
 /* Seamless section for desktop responsive */

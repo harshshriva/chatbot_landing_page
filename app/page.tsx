@@ -130,10 +130,12 @@ export default function Home() {
                     needed. Just drag, drop, and connect steps to build a smart conversation
                     flow in minutes.
                   </p>
-                  <button className="builder-cta-button" onClick={requestDemo}>
-                    Book a Demo
-                    <span className="button-arrow">→</span>
-                  </button>
+                  <div style={{ textAlign: "left" }}>
+                    <button className="builder-cta-button" onClick={requestDemo}>
+                      Book a Demo
+                      <span className="button-arrow">→</span>
+                    </button>
+                  </div>
                 </div>
               </div>
 
@@ -169,10 +171,13 @@ export default function Home() {
                   Lets businesses send automated messages, support chats, and notifications on WhatsApp at scale.<br />
                   The green tick means your account is officially verified by WhatsApp, building trust with customers.
                 </p>
-                <button className="builder-cta-button" onClick={requestDemo}>
-                  Book a Demo
-                  <span className="button-arrow">→</span>
-                </button>
+
+                <div style={{ textAlign: "left" }}>
+                  <button className="builder-cta-button" onClick={requestDemo}>
+                    Book a Demo
+                    <span className="button-arrow">→</span>
+                  </button>
+                </div>
               </div>
             </div>
 
@@ -186,10 +191,12 @@ export default function Home() {
                     the conversation. CRM integration means all customer chats, payments, and details are saved and tracked
                     automatically in your system — helping you manage leads, orders, and support in one place.
                   </p>
-                  <button className="builder-cta-button" onClick={requestDemo}>
-                    Book a Demo
-                    <span className="button-arrow">→</span>
-                  </button>
+                  <div style={{ textAlign: "left" }}>
+                    <button className="builder-cta-button" onClick={requestDemo}>
+                      Book a Demo
+                      <span className="button-arrow">→</span>
+                    </button>
+                  </div>
                 </div>
               </div>
 
@@ -227,10 +234,12 @@ export default function Home() {
                   Lead tracking helps you follow every customer from their first message to final purchase, so you never
                   miss a sale.
                 </p>
-                <button className="builder-cta-button" onClick={requestDemo}>
-                  Book a Demo
-                  <span className="button-arrow">→</span>
-                </button>
+                <div style={{ textAlign: "left" }}>
+                  <button className="builder-cta-button" onClick={requestDemo}>
+                    Book a Demo
+                    <span className="button-arrow">→</span>
+                  </button>
+                </div>
               </div>
             </div>
           </div>
@@ -327,9 +336,12 @@ export default function Home() {
             <p className="free-demo-subtitle">
               Unlock your brand&apos;s potential with our all-in-one customer engagement platform built for modern businesses.
             </p>
-            <button className="free-demo-btn" onClick={requestDemo}>
-              Book a Demo <span className="button-arrow">→</span>
-            </button>
+            <div>
+              <button className="builder-cta-button" onClick={requestDemo}>
+                Book a Demo
+                <span className="button-arrow">→</span>
+              </button>
+            </div>
           </div>
         </section>
 
@@ -358,7 +370,12 @@ export default function Home() {
                 <div className="seamless-form-row">
                   <input type="email" placeholder="Email" required />
                   <input type="tel" placeholder="Phone/Mobile" required />
-                  <button type="submit">Submit</button>
+                  <div>
+                    <button className="builder-cta-button" onClick={requestDemo}>
+                      <span className="button-arrow">→</span>
+                      Submit
+                    </button>
+                  </div>
                 </div>
               </form>
             </div>
